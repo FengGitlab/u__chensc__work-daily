@@ -1,0 +1,10 @@
+firewall-cmd --zone=public --add-port=22005/tcp --permanent
+firewall-cmd --zone=public --add-port=22013/tcp --permanent
+firewall-cmd --zone=public --add-port=22001-22015/tcp --permanent
+
+firewall-cmd --reload
+
+
+firewall-cmd --zone=public --list-ports
+
+netstat -tunlp
